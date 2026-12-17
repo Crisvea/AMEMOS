@@ -33,7 +33,11 @@
 <main class="contenedor">
   <!-- ============ PORTADA (hero) ============ -->
   <section class="hero">
-    <img src="img/landing-hero.jpg" alt="" onerror="this.remove()">
+    <!-- Foto de portada: una versión para celular (vertical) y otra para computador (horizontal), con el encuadre de Figma -->
+    <picture>
+      <source media="(min-width: 960px)" srcset="img/landing-hero-escritorio.jpg">
+      <img src="img/landing-hero.jpg" alt="" onerror="this.parentNode.remove()">
+    </picture>
     <div class="textos">
       <h1>Cuidar también<br><span class="coral">se aprende,</span><span class="liviano">y no tienes que hacerlo a solas.</span></h1>
       <p class="bajada">Guía visual, paso a paso, para asistir de forma segura a personas con AME 2.</p>
