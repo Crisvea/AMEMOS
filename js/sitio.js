@@ -28,6 +28,32 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("abierto")) cerrarMenu(); });
   }
 
+
+  /* ---------- Submenú "AME y cuidados" ---------- */
+  var grupoEsc = document.querySelector(".nav-grupo");
+  var botonEsc = document.querySelector(".nav-desplegar");
+  if (grupoEsc && botonEsc) {
+    botonEsc.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var abierto = grupoEsc.classList.toggle("abierto");
+      botonEsc.setAttribute("aria-expanded", abierto ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) {
+      if (!grupoEsc.contains(e.target)) { grupoEsc.classList.remove("abierto"); botonEsc.setAttribute("aria-expanded", "false"); }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { grupoEsc.classList.remove("abierto"); botonEsc.setAttribute("aria-expanded", "false"); }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".fila-desplegar"), function (b) {
+    b.addEventListener("click", function () {
+      var lista = document.getElementById(b.getAttribute("aria-controls"));
+      var abrir = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", abrir ? "true" : "false");
+      if (lista) lista.hidden = !abrir;
+    });
+  });
+
   /* ---------- Botón ↑ ---------- */
   var arriba = document.querySelector(".boton-arriba");
   if (arriba) {

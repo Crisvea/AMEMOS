@@ -44,6 +44,7 @@
     "cerrar": '<path d="M6 6l12 12M18 6L6 18"/>',
     "chevron-der": '<path d="M9 6l6 6-6 6"/>',
     "chevron-izq": '<path d="M15 6l-6 6 6 6"/>',
+    "chevron-abajo": '<path d="M6 9l6 6 6-6"/>',
     "flecha-diagonal": '<path d="M7 17L17 7M8 7h9v9"/>',
     "flecha-izq": '<path d="M19 12H5M11 6l-6 6 6 6"/>',
     "flecha-arriba": '<path d="M12 19V5M6 11l6-6 6 6"/>'

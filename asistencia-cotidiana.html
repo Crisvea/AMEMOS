@@ -6,16 +6,16 @@
 <title>Asistencia cotidiana · AMEMOS</title>
 <meta name="description" content="AMEMOS · El buen cuidado: guía visual, paso a paso, para asistir de forma segura a personas con AME tipo 2.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/estilos.css?v=2">
 </head>
 <body>
-<script src="js/iconos.js"></script>
+<script src="js/iconos.js?v=2"></script>
 
 <!-- ============ MENÚ SUPERIOR (igual en todas las páginas) ============ -->
 <header class="encabezado">
   <div class="contenedor">
     <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
-    <nav class="nav-escritorio" aria-label="Menú principal"><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg>AME y cuidados</a><a href="asistencia-cotidiana.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg>Asistencia cotidiana</a><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg>Tu autocuidado</a><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg>Páginas de interés</a></nav>
+    <nav class="nav-escritorio" aria-label="Menú principal"><div class="nav-grupo"><button class="nav-desplegar" aria-expanded="false" aria-controls="sub-ame-escritorio"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg>AME y cuidados<svg class="icono" aria-hidden="true"><use href="#i-chevron-abajo"></use></svg></button><div class="submenu" id="sub-ame-escritorio"><div class="submenu-caja"><a href="conocer-la-ame.html">Conocer la AME</a><a href="cuidado-fisico.html">Cuidado físico del paciente</a></div></div></div><a href="asistencia-cotidiana.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg>Asistencia cotidiana</a><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg>Tu autocuidado</a><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg>Páginas de interés</a></nav>
     <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg></button>
   </div>
 </header>
@@ -25,7 +25,7 @@
       <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
       <button class="boton-menu cerrar-menu" aria-label="Cerrar menú" style="display:grid"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
     </div>
-    <ul><li><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg><span>AME y cuidados</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="asistencia-cotidiana.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg><span>Asistencia cotidiana</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg><span>Tu autocuidado</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg><span>Páginas de interés</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li></ul>
+    <ul><li class="grupo"><button class="fila-desplegar" aria-expanded="false" aria-controls="sub-ame-movil"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg><span>AME y cuidados</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></button><ul class="submenu-movil" id="sub-ame-movil" hidden><li><a href="conocer-la-ame.html">Conocer la AME</a></li><li><a href="cuidado-fisico.html">Cuidado físico del paciente</a></li></ul></li><li><a href="asistencia-cotidiana.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg><span>Asistencia cotidiana</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg><span>Tu autocuidado</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg><span>Páginas de interés</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li></ul>
     <p class="nota">Esta guía complementa lo que les indique el equipo de salud.</p>
   </div>
 </div>
@@ -153,6 +153,6 @@
 </footer>
 
 <button class="boton-arriba" aria-label="Volver arriba"><svg class="icono" aria-hidden="true"><use href="#i-flecha-arriba"></use></svg></button>
-<script src="js/sitio.js"></script>
+<script src="js/sitio.js?v=2"></script>
 </body>
 </html>
