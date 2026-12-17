@@ -62,6 +62,6 @@ Abre `css/estilos.css`. Al principio están todos los colores, por ejemplo `--mo
 2. Arriba a la derecha toca **+** → **New repository**. Nombre: `amemos`. Déjalo en **Public** y toca **Create repository**.
 3. En la página del repositorio toca **uploading an existing file**. Arrastra **todo el contenido de esta carpeta** (no la carpeta, sino lo que tiene adentro). Abajo toca **Commit changes**.
 4. Ve a **Settings** → **Pages**. En "Branch" elige **main** y **/(root)**, y toca **Save**.
-5. Espera uno o dos minutos. Tu web quedará en `https://TU-USUARIO.github.io/amemos/`.
+5. Espera uno o dos minutos. Tu web quedará en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/` (la tuya: https://crisvea.github.io/AMEMOS/).
 
 Para corregir algo después: abre el archivo en GitHub, toca el lápiz, cambia y toca **Commit changes**. La web se actualiza sola en uno o dos minutos. Para agregar fotos: entra a la carpeta `img` en GitHub → **Add file** → **Upload files**.
