@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Páginas de interés · AMEMOS</title>
+<meta name="description" content="AMEMOS · El buen cuidado: guía visual, paso a paso, para asistir de forma segura a personas con AME tipo 2.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<script src="js/iconos.js"></script>
+
+<!-- ============ MENÚ SUPERIOR (igual en todas las páginas) ============ -->
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
+    <nav class="nav-escritorio" aria-label="Menú principal"><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg>AME y cuidados</a><a href="asistencia-cotidiana.html"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg>Asistencia cotidiana</a><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg>Tu autocuidado</a><a href="paginas-de-interes.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg>Páginas de interés</a></nav>
+    <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+  </div>
+</header>
+<div class="menu-movil" id="menu-movil" role="dialog" aria-label="Menú">
+  <div class="contenedor">
+    <div class="encabezado-menu" style="height:var(--alto-menu);display:flex;align-items:center;justify-content:space-between">
+      <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
+      <button class="boton-menu cerrar-menu" aria-label="Cerrar menú" style="display:grid"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
+    </div>
+    <ul><li><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg><span>AME y cuidados</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="asistencia-cotidiana.html"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg><span>Asistencia cotidiana</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg><span>Tu autocuidado</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="paginas-de-interes.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg><span>Páginas de interés</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li></ul>
+    <p class="nota">Esta guía complementa lo que les indique el equipo de salud.</p>
+  </div>
+</div>
+
+<main class="contenedor c-coral">
+  <h1 class="titulo-pagina">Páginas de interés</h1>
+  <p style="margin-top:8px">Organizaciones y comunidades que también acompañan a familias con AME.</p>
+
+  <!-- ============ REVISIÓN PROFESIONAL ============ -->
+  <section class="bloque">
+    <div class="recuadro revisado c-coral">
+      <span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-02"></use></svg></span>
+      <p><strong>Contenido revisado por profesionales</strong>Lo que enseña esta guía fue revisado por un/a kinesiólogo/a, para que puedas aplicarlo con confianza.<br><span class="pequeno">Última revisión: por confirmar</span></p>
+    </div>
+  </section>
+
+  <!-- ============ ORGANIZACIONES ============ -->
+  <section class="bloque">
+    <p class="etiqueta-seccion c-coral">Organizaciones</p>
+    <h2 class="titulo-bloque">Organizaciones y apoyo</h2>
+    <p class="ancho-texto">Comunidades y fundaciones dedicadas a la AME, donde también puedes encontrar orientación y compañía.</p>
+    <div class="grilla-enlaces tres">
+      <a class="tflecha  c-coral" href="https://www.famechile.cl" target="_blank" rel="noopener"><span class="textos"><span class="eti">Chile</span><h3 class="titulo-tarjeta">FAME Chile</h3><span class="pequeno">Agrupación de familias y personas con AME en Chile.</span></span><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></a>
+      <a class="tflecha  c-coral" href="https://www.fundame.net/" target="_blank" rel="noopener"><span class="textos"><span class="eti">España</span><h3 class="titulo-tarjeta">FundAME</h3><span class="pequeno">Fundación de AME en España, con información para familias.</span></span><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></a>
+      <a class="tflecha  c-coral" href="https://www.mda.org/" target="_blank" rel="noopener"><span class="textos"><span class="eti">EE. UU.</span><h3 class="titulo-tarjeta">MDA</h3><span class="pequeno">Asociación de EE. UU. con información sobre la AME y recursos para cuidar. Sitio en inglés.</span></span><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PIE DE PÁGINA ============ -->
+<footer class="pie">
+  <div class="contenedor">
+    <div class="aviso c-coral">
+      <span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-02"></use></svg></span>
+      <p>Esta página complementa, y no reemplaza, lo que les indique el equipo de salud. Si tienes dudas, consulta siempre a tu profesional.</p>
+    </div>
+    <hr>
+    <p class="creditos">Proyecto de título AME-MOS El Buen Cuidado · Diseño: Cristóbal Vera · Diseño Gráfico, Universidad del Desarrollo · 2026</p>
+  </div>
+</footer>
+<script src="js/sitio.js"></script>
+</body>
+</html>

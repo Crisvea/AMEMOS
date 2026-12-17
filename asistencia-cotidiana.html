@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es" class="con-indice">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistencia cotidiana · AMEMOS</title>
+<meta name="description" content="AMEMOS · El buen cuidado: guía visual, paso a paso, para asistir de forma segura a personas con AME tipo 2.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<script src="js/iconos.js"></script>
+
+<!-- ============ MENÚ SUPERIOR (igual en todas las páginas) ============ -->
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
+    <nav class="nav-escritorio" aria-label="Menú principal"><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg>AME y cuidados</a><a href="asistencia-cotidiana.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg>Asistencia cotidiana</a><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg>Tu autocuidado</a><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg>Páginas de interés</a></nav>
+    <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+  </div>
+</header>
+<div class="menu-movil" id="menu-movil" role="dialog" aria-label="Menú">
+  <div class="contenedor">
+    <div class="encabezado-menu" style="height:var(--alto-menu);display:flex;align-items:center;justify-content:space-between">
+      <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
+      <button class="boton-menu cerrar-menu" aria-label="Cerrar menú" style="display:grid"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
+    </div>
+    <ul><li><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg><span>AME y cuidados</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="asistencia-cotidiana.html" aria-current="page"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg><span>Asistencia cotidiana</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg><span>Tu autocuidado</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg><span>Páginas de interés</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li></ul>
+    <p class="nota">Esta guía complementa lo que les indique el equipo de salud.</p>
+  </div>
+</div>
+
+<!-- ============ ÍNDICE FIJO EN CÁPSULA ============ -->
+<div class="indice c-lo-basico">
+  <div class="contenedor">
+    <nav class="capsula" aria-label="Bloques de esta página">
+      <a href="#lo-basico" class="activo c-lo-basico" data-color="c-lo-basico">Básicos</a>
+      <a href="#maniobras" class="c-maniobras" data-color="c-maniobras">Maniobras</a>
+      <a href="#movilidad" class="c-movilidad" data-color="c-movilidad">Movilidad</a>
+      <a href="#transferencias" class="c-transferencias" data-color="c-transferencias">Transferencias</a>
+    </nav>
+  </div>
+  <div class="avance"><span></span></div>
+</div>
+
+<main class="contenedor">
+  <h1 class="titulo-pagina">Asistencia cotidiana</h1>
+
+  <!-- ============ BLOQUE 1 · LO BÁSICO ============ -->
+  <section class="bloque basico c-lo-basico" id="lo-basico">
+    <div class="columna-izq">
+      <p class="etiqueta-seccion c-lo-basico">Lo básico</p>
+      <h2 class="titulo-bloque">Lo básico: ¡a gusto en la silla!</h2>
+      <p>Una buena asistencia empieza con una buena postura. Antes de hacer cualquier maniobra, revisa que la persona esté cómoda y segura en su silla.</p>
+      <!-- Foto de la postura: guarda la foto como img/lo-basico-postura.jpg.
+           Para mover un número sobre la foto, cambia sus valores left (horizontal) y top (vertical). -->
+      <div class="foto foto-basico"><span class="desc">FOTO · postura correcta en la silla</span>
+        <img src="img/lo-basico-postura.jpg" alt="Persona sentada con buena postura en su silla de ruedas" loading="lazy" onerror="this.remove()">
+        <span class="numero punto" style="left:46.4%;top:19.2%">1</span>
+        <span class="numero punto" style="left:54.2%;top:43.3%">2</span>
+        <span class="numero punto" style="left:40.2%;top:60.0%">3</span>
+        <span class="numero punto" style="left:21.2%;top:77.5%">4</span>
+        <span class="numero punto" style="left:74.3%;top:69.2%">5</span>
+      </div>
+    </div>
+    <div class="columna-der">
+      <ol class="lista-caja" aria-label="Revisa estos puntos">
+        <li><span class="numero">1</span><p><strong>Pies:</strong> bien apoyados en el reposapiés, nunca colgando.</p></li>
+        <li><span class="numero">2</span><p><strong>Cadera y espalda:</strong> rectas, sin caer hacia un lado.</p></li>
+        <li><span class="numero">3</span><p><strong>Posición:</strong> al centro del asiento, con la espalda apoyada en el respaldo.</p></li>
+        <li><span class="numero">4</span><p><strong>Cabeza y cuello:</strong> cómodos y sin tensión. Son zonas delicadas, y en las maniobras verás cómo cuidarlas.</p></li>
+        <li><span class="numero">5</span><p><strong>Cinturón:</strong> revisa que no haya quedado bajo el cojín, porque puede incomodar.</p></li>
+      </ol>
+      <p class="nota-caja">Estas son indicaciones generales: cada persona es distinta.</p>
+      <div class="recuadro tip c-coral "><span class="icirc c-coral"><svg class="icono" aria-hidden="true"><use href="#i-09"></use></svg></span><p><strong>Tip</strong>La mejor guía es la propia persona. Pregúntale: ¿Está bien así? ¿Estás cómodo/a? ¿Te falta algo?</p></div>
+      <div class="recuadro detente c-coral "><span class="icirc c-coral"><svg class="icono" aria-hidden="true"><use href="#i-06"></use></svg></span><p><strong>Detente si…</strong>hay dolor o incomodidad: ajusta la postura o haz una pausa antes de seguir.</p></div>
+      <p class="nota-caja">Esta guía complementa lo que les indique el equipo de salud.</p>
+      <a class="pildora c-cuidado-fisico" href="cuidado-fisico.html">Volver a cuidados físicos<span class="circ"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></a>
+    </div>
+  </section>
+
+  <hr class="separador">
+
+  <!-- ============ BLOQUE 2 · MANIOBRAS DE ASISTENCIA ============ -->
+  <section class="c-maniobras" id="maniobras">
+    <p class="etiqueta-seccion c-maniobras">Maniobras</p>
+    <h2 class="titulo-bloque texto-color">Maniobras de asistencia</h2>
+    <p style="margin-top:12px">Cada situación pide una maniobra distinta, pero hay principios que te acompañan siempre.</p>
+    <div class="filas dos" style="margin-top:24px">
+      <div class="fila c-maniobras"><span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-24"></use></svg></span><p><strong>Avisa antes de actuar</strong>Cuéntale a la persona qué vas a hacer y en qué momento, para que sepa qué esperar.</p></div>
+      <div class="fila c-maniobras"><span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-23"></use></svg></span><p><strong>Deja que aporte lo que quiera</strong>Si acompaña el movimiento, síguelo. Así participa y no siente que le hacen todo.</p></div>
+      <div class="fila c-maniobras"><span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-20"></use></svg></span><p><strong>Cuida tu espalda</strong>Mantenla recta para evitar lesiones o dolores en la zona lumbar.</p></div>
+      <div class="fila c-maniobras"><span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-08"></use></svg></span><p><strong>Si no puedes hacerlo con seguridad, no lo intentes</strong>Pide ayuda.</p></div>
+    </div>
+    <h3 class="titulo-sub" style="margin-top:32px">Tipos de maniobras</h3>
+    <div class="filas dos" style="margin-top:16px">
+      <div class="fila c-movilidad"><span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg></span><p><strong class="texto-color">Movilidad</strong>Moverse de un lugar a otro con la silla.</p></div>
+      <div class="fila c-transferencias"><span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-04"></use></svg></span><p><strong class="texto-color">Transferencias</strong>Pasar de la silla a otro lugar, y volver.</p></div>
+    </div>
+  </section>
+
+  <hr class="separador">
+
+  <!-- ============ BLOQUE 3 · MOVILIDAD ============ -->
+  <section class="c-movilidad" id="movilidad">
+    <p class="etiqueta-seccion c-movilidad">Movilidad</p>
+    <h2 class="titulo-bloque texto-color">Movilidad</h2>
+    <p class="cuerpo-ancho" style="margin-top:12px">Cada lugar tiene sus propias exigencias, y moverse con calma es parte de hacerlo bien. Aquí verás cómo desplazar la silla de ruedas cuidando a la persona y cuidándote tú también. Elige la situación que necesitas.</p>
+    <p class="nota-caja" style="margin-top:8px"><strong>Nota:</strong> esta sección está pensada para sillas de ruedas manuales.</p>
+    <div class="tarjetas tres" style="margin-top:24px">
+      <a class="tarjeta compacta c-movilidad" id="tarjeta-terreno-plano" href="contexto-terreno-plano.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/terreno-plano.jpg" alt="Terreno plano" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Terreno plano</h3><p class="pequeno">Avanzar sobre una superficie lisa.</p></a>
+      <a class="tarjeta compacta c-movilidad" id="tarjeta-puertas" href="contexto-puertas.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/puertas.jpg" alt="Puertas" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Puertas</h3><p class="pequeno">Pasar por puertas, ascensores y espacios angostos.</p></a>
+      <a class="tarjeta compacta c-movilidad" id="tarjeta-terreno-obstruido" href="contexto-terreno-obstruido.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/terreno-obstruido.jpg" alt="Terreno obstruido" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Terreno obstruido</h3><p class="pequeno">Avanzar cuando el piso no es parejo o hay obstáculos.</p></a>
+      <a class="tarjeta compacta c-movilidad" id="tarjeta-desnivel" href="contexto-desnivel.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/desnivel.jpg" alt="Desnivel" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Desnivel</h3><p class="pequeno">Bordillos y escalones pequeños.</p></a>
+      <a class="tarjeta compacta c-movilidad" id="tarjeta-rampa" href="contexto-rampa.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/rampa.jpg" alt="Rampa" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Rampa</h3><p class="pequeno">Subir y bajar con control.</p></a>
+    </div>
+    <p class="nota-caja" style="margin-top:24px"><strong>Escaleras:</strong> esta guía no las incluye. Siempre que puedas, usa rampa o ascensor. Si no hay otra opción, no lo hagas a solas: pide ayuda a otras personas y pónganse de acuerdo antes de levantar la silla. Recuerda explicarle a la persona, paso a paso, lo que van a hacer.</p>
+  </section>
+
+  <hr class="separador">
+
+  <!-- ============ BLOQUE 4 · TRANSFERENCIAS ============ -->
+  <section class="c-transferencias" id="transferencias">
+    <p class="etiqueta-seccion c-transferencias">Transferencias</p>
+    <h2 class="titulo-bloque texto-color">Transferencias</h2>
+    <p class="cuerpo-ancho" style="margin-top:12px">Pasar de la silla a otro lugar, y volver a ella, son de los momentos que más cuidado piden. Aquí verás cómo hacerlo cuidando a la persona y cuidándote tú también. Recuerda poner los frenos de la silla antes de cada maniobra. Elige la situación que necesitas.</p>
+    <p class="nota-caja" style="margin-top:8px"><strong>Nota:</strong> esta sección sirve para sillas manuales y eléctricas, porque la maniobra no cambia según el tipo de silla.</p>
+    <div class="tarjetas tres" style="margin-top:24px">
+      <a class="tarjeta compacta c-transferencias" id="tarjeta-silla-taza-de-bano" href="contexto-silla-taza-de-bano.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/silla-taza-de-bano.jpg" alt="Silla – taza de baño" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Silla – taza de baño</h3><p class="pequeno">Pasar a la taza y volver a la silla.</p></a>
+      <a class="tarjeta compacta c-transferencias" id="tarjeta-silla-cama" href="contexto-silla-cama.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/silla-cama.jpg" alt="Silla – cama" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Silla – cama</h3><p class="pequeno">Pasar a la cama y volver a la silla.</p></a>
+      <a class="tarjeta compacta c-transferencias" id="tarjeta-silla-ducha" href="contexto-silla-ducha.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/silla-ducha.jpg" alt="Silla – ducha" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Silla – ducha</h3><p class="pequeno">Pasar a la ducha y volver a la silla.</p></a>
+      <a class="tarjeta compacta c-transferencias" id="tarjeta-silla-asiento" href="contexto-silla-asiento.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/silla-asiento.jpg" alt="Silla – asiento" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Silla – asiento</h3><p class="pequeno">A una silla común o a un sofá, y de regreso.</p></a>
+      <a class="tarjeta compacta c-transferencias" id="tarjeta-silla-auto" href="contexto-silla-auto.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/contextos/silla-auto.jpg" alt="Silla – auto" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Silla – auto</h3><p class="pequeno">Subir al auto y volver a la silla.</p></a>
+    </div>
+  </section>
+
+  <!-- ============ CIERRE ============ -->
+  <section class="bloque">
+    <a class="tflecha destacada tinte c-autocuidado" href="tu-autocuidado.html"><span class="textos"><span class="eti">Sigue con</span><h3 class="titulo-tarjeta">Tu autocuidado</h3><span class="pequeno">Tu bienestar también importa.</span></span><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></a>
+  </section>
+</main>
+
+<!-- ============ PIE DE PÁGINA ============ -->
+<footer class="pie">
+  <div class="contenedor">
+    <div class="aviso c-coral">
+      <span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-02"></use></svg></span>
+      <p>Esta página complementa, y no reemplaza, lo que les indique el equipo de salud. Si tienes dudas, consulta siempre a tu profesional. Lo que aquí ves fue revisado por profesionales; conoce más en <a href="paginas-de-interes.html">Páginas de interés</a>.</p>
+    </div>
+    <hr>
+    <p class="creditos">Proyecto de título AME-MOS El Buen Cuidado · Diseño: Cristóbal Vera · Diseño Gráfico, Universidad del Desarrollo · 2026</p>
+  </div>
+</footer>
+
+<button class="boton-arriba" aria-label="Volver arriba"><svg class="icono" aria-hidden="true"><use href="#i-flecha-arriba"></use></svg></button>
+<script src="js/sitio.js"></script>
+</body>
+</html>

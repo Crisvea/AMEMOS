@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMEMOS · El buen cuidado</title>
+<meta name="description" content="AMEMOS · El buen cuidado: guía visual, paso a paso, para asistir de forma segura a personas con AME tipo 2.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<script src="js/iconos.js"></script>
+
+<!-- ============ MENÚ SUPERIOR (igual en todas las páginas) ============ -->
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
+    <nav class="nav-escritorio" aria-label="Menú principal"><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg>AME y cuidados</a><a href="asistencia-cotidiana.html"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg>Asistencia cotidiana</a><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg>Tu autocuidado</a><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg>Páginas de interés</a></nav>
+    <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+  </div>
+</header>
+<div class="menu-movil" id="menu-movil" role="dialog" aria-label="Menú">
+  <div class="contenedor">
+    <div class="encabezado-menu" style="height:var(--alto-menu);display:flex;align-items:center;justify-content:space-between">
+      <a class="logo" href="index.html" aria-label="AMEMOS, El buen cuidado: ir al inicio"><svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg><span class="nombre"><b><span>AME</span>MOS</b><small>El buen cuidado</small></span></a>
+      <button class="boton-menu cerrar-menu" aria-label="Cerrar menú" style="display:grid"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg></button>
+    </div>
+    <ul><li><a href="conocer-la-ame.html"><svg class="icono" aria-hidden="true"><use href="#i-11"></use></svg><span>AME y cuidados</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="asistencia-cotidiana.html"><svg class="icono" aria-hidden="true"><use href="#i-03"></use></svg><span>Asistencia cotidiana</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="tu-autocuidado.html"><svg class="icono" aria-hidden="true"><use href="#i-10"></use></svg><span>Tu autocuidado</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li><li><a href="paginas-de-interes.html"><svg class="icono" aria-hidden="true"><use href="#i-12"></use></svg><span>Páginas de interés</span><svg class="icono" aria-hidden="true"><use href="#i-chevron-der"></use></svg></a></li></ul>
+    <p class="nota">Esta guía complementa lo que les indique el equipo de salud.</p>
+  </div>
+</div>
+
+<main class="contenedor">
+  <!-- ============ PORTADA (hero) ============ -->
+  <section class="hero">
+    <img src="img/landing-hero.jpg" alt="" onerror="this.remove()">
+    <div class="textos">
+      <h1>Cuidar también<br><span class="coral">se aprende,</span><span class="liviano">y no tienes que hacerlo a solas.</span></h1>
+      <p class="bajada">Guía visual, paso a paso, para asistir de forma segura a personas con AME 2.</p>
+      <p class="nota">Esta guía complementa lo que les indique el equipo de salud.</p>
+    </div>
+  </section>
+
+  <!-- ============ ¿QUÉ NECESITAS HOY? ============ -->
+  <section class="bloque">
+    <h2 class="titulo-bloque">¿Qué necesitas hoy?</h2>
+    <div class="tarjetas cuatro">
+      <a class="tarjeta c-movilidad" href="asistencia-cotidiana.html#movilidad"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/landing-movilidad.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Movilidad y silla de ruedas</h3><p class="pequeno">Desplazamiento e interacción paciente-silla.</p></a>
+      <a class="tarjeta c-transferencias" href="asistencia-cotidiana.html#transferencias"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/landing-transferencias.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Transferencias cotidianas</h3><p class="pequeno">Maniobras de transferencias para el paciente.</p></a>
+      <a class="tarjeta c-autocuidado" href="tu-autocuidado.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/landing-autocuidado.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Tu autocuidado</h3><p class="pequeno">Porque tu bienestar también importa.</p></a>
+      <a class="tarjeta c-cuidado-fisico" href="cuidado-fisico.html"><div class="media"><div class="foto "><span class="desc">FOTO</span><img src="img/landing-cuidado-fisico.jpg" alt="" loading="lazy" onerror="this.remove()"></div><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></div><h3 class="titulo-tarjeta">Cuidado físico del paciente</h3><p class="pequeno">Posturas, descanso y cuidados diarios del cuerpo.</p></a>
+    </div>
+  </section>
+
+  <!-- ============ CONOCER LA AME (tarjeta destacada) ============ -->
+  <section class="bloque">
+    <a class="tflecha destacada borde c-coral" href="conocer-la-ame.html"><span class="textos"><span class="eti">Para repasar</span><h3 class="titulo-tarjeta">Conocer la AME</h3><span class="pequeno">Un repaso breve sobre qué es la AME tipo 2.</span></span><span class="bflecha"><svg class="icono" aria-hidden="true"><use href="#i-flecha-diagonal"></use></svg></span></a>
+  </section>
+
+  <!-- ============ NUESTRA MISIÓN ============ -->
+  <section class="bloque mision ancho-texto">
+    <svg class="simbolo" aria-hidden="true"><use href="#simbolo-amemos"></use></svg>
+    <h2 class="titulo-bloque">Nuestra misión</h2>
+    <p>Pretendemos brindar ayuda frente a complicaciones cotidianas que experimentan pacientes de AME tipo 2, junto a un enfoque tanto para el usuario como para el cuidador / asistente encargado, facilitando y mejorando la calidad de vida de ambos protagonistas.</p>
+  </section>
+</main>
+
+<!-- ============ PIE DE PÁGINA ============ -->
+<footer class="pie">
+  <div class="contenedor">
+    <div class="aviso c-coral">
+      <span class="icirc"><svg class="icono" aria-hidden="true"><use href="#i-02"></use></svg></span>
+      <p>Esta página complementa, y no reemplaza, lo que les indique el equipo de salud. Si tienes dudas, consulta siempre a tu profesional. Lo que aquí ves fue revisado por profesionales; conoce más en <a href="paginas-de-interes.html">Páginas de interés</a>.</p>
+    </div>
+    <hr>
+    <p class="creditos">Proyecto de título AME-MOS El Buen Cuidado · Diseño: Cristóbal Vera · Diseño Gráfico, Universidad del Desarrollo · 2026</p>
+  </div>
+</footer>
+<script src="js/sitio.js"></script>
+</body>
+</html>
