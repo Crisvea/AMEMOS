@@ -514,6 +514,6 @@ main { padding-top: 16px; }
 /* Cabecera de página con recuadro al lado (Páginas de interés) */
 .cabecera-dos > .recuadro { margin-top: 32px; }
 @media (min-width: 960px) {
-  .cabecera-dos { display: grid; grid-template-columns: 1fr 588px; gap: 48px; align-items: center; }
-  .cabecera-dos > .recuadro { margin-top: 0; max-width: none; }
+  .cabecera-dos { display: grid; grid-template-columns: 1fr 588px; gap: 48px; align-items: start; }
+  .cabecera-dos > .recuadro { margin-top: 11px; max-width: none; } /* alinea el borde con la parte alta de las letras del título */
 }
