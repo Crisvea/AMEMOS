@@ -509,3 +509,4 @@ main { padding-top: 16px; }
 .texto-ilus > div > * + * { margin-top: 12px; }
 /* Tarjetas de Conocer la AME: borde del color de su destino */
 .borde-color .tflecha { border: 2px solid var(--c); }
+.foto-basico .punto { width: 26px; height: 26px; font-size: 13px; }
