@@ -279,7 +279,7 @@ body.menu-activo { overflow: hidden; }
 }
 .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .foto .desc { padding: 12px; text-align: center; font-size: 14px; line-height: 20px; }
-.ilustracion { aspect-ratio: 358 / 240; }
+.ilustracion { aspect-ratio: 358 / 200; }
 
 /* ---------- Tarjeta con muesca (elemento firma) ---------- */
 .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 16px; }
@@ -336,6 +336,7 @@ main { padding-top: 16px; }
   .dos-col { grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
   .dos-col.centro { align-items: center; }
   .media-filas { grid-template-columns: 588px 1fr; }
+  .ilustracion { aspect-ratio: 588 / 300; }
   .texto-ilus { grid-template-columns: 1fr 588px; align-items: center; }
 }
 
