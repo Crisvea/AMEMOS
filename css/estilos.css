@@ -261,7 +261,7 @@ body.menu-activo { overflow: hidden; }
 /* Recuadros: Tip, Qué cuidar, Detente si…, Avisa si… */
 .recuadro { display: flex; gap: 16px; align-items: flex-start; padding: 16px; border-radius: var(--radio); }
 .recuadro strong { display: block; }
-.recuadro.tip { background: var(--superficie); }
+.recuadro.tip { border: 2px solid var(--acento); }
 .recuadro.cuidar { border: 2px solid var(--c); }
 .recuadro.detente { border: 2px solid var(--oscuro); }
 @media (min-width: 960px) { .recuadro { padding: 20px 24px; } }
@@ -451,7 +451,7 @@ main { padding-top: 16px; }
 .volver-texto { display: block; text-align: center; margin-top: 16px; font-weight: 700; text-underline-offset: 3px; }
 
 /* ---------- Páginas de interés ---------- */
-.recuadro.revisado { border: 1.5px solid var(--oscuro); max-width: 600px; }
+.recuadro.revisado { border: 2px solid var(--oscuro); max-width: 600px; }
 
 /* ---------- Ajustes de espaciado ---------- */
 .basico .columna-der { margin-top: 24px; }
@@ -507,6 +507,4 @@ main { padding-top: 16px; }
 .menu-movil .submenu-movil li a[aria-current="page"]::before { left: 10px; height: 18px; margin-top: -9px; }
 .ilustracion-png { width: 100%; height: auto; }
 .texto-ilus > div > * + * { margin-top: 12px; }
-/* Tarjetas de Conocer la AME: borde del color de su destino */
-.borde-color .tflecha { border: 2px solid var(--c); }
 .foto-basico .punto { width: 26px; height: 26px; font-size: 13px; }
