@@ -505,3 +505,5 @@ main { padding-top: 16px; }
 .menu-movil .submenu-movil li a { min-height: 48px; padding: 0 12px; font-size: 16px; }
 .menu-movil .submenu-movil li a[aria-current="page"] { background: none; padding-left: 24px; }
 .menu-movil .submenu-movil li a[aria-current="page"]::before { left: 10px; height: 18px; margin-top: -9px; }
+.ilustracion-png { width: 100%; height: auto; }
+.texto-ilus > div > * + * { margin-top: 12px; }
