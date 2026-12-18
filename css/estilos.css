@@ -280,6 +280,7 @@ body.menu-activo { overflow: hidden; }
 .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .foto .desc { padding: 12px; text-align: center; font-size: 14px; line-height: 20px; }
 .ilustracion { aspect-ratio: 358 / 200; }
+.foto.transparente { background: none; border-radius: 0; }
 
 /* ---------- Tarjeta con muesca (elemento firma) ---------- */
 .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 16px; }
