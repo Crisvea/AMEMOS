@@ -508,5 +508,5 @@ main { padding-top: 16px; }
 .menu-movil .submenu-movil li a[aria-current="page"] { background: none; padding-left: 24px; }
 .menu-movil .submenu-movil li a[aria-current="page"]::before { left: 10px; height: 18px; margin-top: -9px; }
 .ilustracion-png { width: 100%; height: auto; }
-.texto-ilus > div > * + * { margin-top: 12px; }
+.texto-ilus > div:not(.foto) > * + * { margin-top: 12px; }
 .foto-basico .punto { width: 26px; height: 26px; font-size: 13px; }
