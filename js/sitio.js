@@ -112,7 +112,7 @@
     var etq = video.querySelector(".etq-texto");
     if (etq && datos.duracion) etq.textContent = "Video · " + datos.duracion;
     var id = datos.enlace ? idYoutube(datos.enlace) : null;
-    if (id) video.style.backgroundImage = "url(https://i.ytimg.com/vi/" + id + "/hqdefault.jpg)";
+    if (id && !video.style.backgroundImage) video.style.backgroundImage = "url(https://i.ytimg.com/vi/" + id + "/hqdefault.jpg)"; // solo si no tiene portada propia
     else if (!datos.enlace) video.classList.add("sin-video");
     video.addEventListener("click", function () { if (!video.classList.contains("reproduciendo")) reproducir(video, 0); });
   });

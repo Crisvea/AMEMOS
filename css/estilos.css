@@ -412,13 +412,17 @@ main { padding-top: 16px; }
   background: var(--oscuro); color: var(--blanco); border-radius: 999px; padding: 3px 10px 3px 8px;
   font-size: 12px; line-height: 16px; font-weight: 700;
 }
-.video .etq .icono { width: 12px; height: 12px; }
+.video .etq .icono { width: 17px; height: 10px; }
 .video .play {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-  width: 56px; height: 56px; border-radius: 50%; background: var(--blanco); color: var(--oscuro);
+  width: 72px; height: 72px; border-radius: 50%; background: var(--blanco); color: var(--oscuro);
   display: grid; place-items: center; box-shadow: 0 4px 16px rgba(26,29,61,.2);
 }
-.video .play .icono { width: 26px; height: 26px; margin-left: 3px; }
+.video .play .icono { width: 28px; height: 31px; margin-left: 4px; }
+@media (min-width: 960px) {
+  .video .play { width: 92px; height: 92px; }
+  .video .play .icono { width: 36px; height: 40px; margin-left: 5px; }
+}
 .video .pronto {
   position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
   background: var(--blanco); border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 18px; white-space: nowrap;
