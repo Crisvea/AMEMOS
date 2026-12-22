@@ -151,3 +151,12 @@
   // guarda la portada original de cada video para poder restaurarla
   Array.prototype.forEach.call(document.querySelectorAll(".video[data-video]"), function (v) { v.dataset.portada = v.innerHTML; });
 })();
+
+// Pantalla de carga: un toque o clic la salta; se quita del todo al terminar
+(function () {
+  var intro = document.querySelector(".intro-carga");
+  if (!intro) return;
+  if (document.documentElement.classList.contains("sin-intro")) { intro.remove(); return; }
+  intro.addEventListener("click", function () { intro.classList.add("saltar"); });
+  intro.addEventListener("animationend", function (e) { if (e.target === intro && e.animationName === "intro-salida") intro.remove(); });
+})();

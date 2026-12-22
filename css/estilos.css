@@ -514,3 +514,36 @@ main { padding-top: 16px; }
   .cabecera-dos { display: grid; grid-template-columns: 1fr 588px; gap: 48px; align-items: start; }
   .cabecera-dos > .recuadro { margin-top: 11px; max-width: none; } /* alinea el borde con la parte alta de las letras del título */
 }
+
+/* ---------- Pantalla de carga: motion del símbolo (solo la primera página de cada visita) ---------- */
+.intro-carga {
+  position: fixed; inset: 0; z-index: 9999; background: var(--fondo);
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  animation: intro-salida .38s ease-in 2.15s forwards;
+}
+.sin-intro .intro-carga { display: none; }
+.intro-simbolo { width: 150px; height: 150px; transform-origin: 50% 60%; animation: intro-latidos 1.5s ease-in-out .6s both; }
+@media (min-width: 960px) { .intro-simbolo { width: 210px; height: 210px; } }
+.intro-simbolo svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.intro-color { fill: var(--acento); animation: intro-colores 1.5s step-end .6s both; }
+.intro-cuerpo { transform-box: view-box; transform-origin: 18px 26px; animation: intro-pop .5s cubic-bezier(.3,1.5,.6,1) .05s both; }
+.intro-cabeza1, .intro-cabeza2 { animation: intro-cae .42s cubic-bezier(.3,1.6,.6,1) both; }
+.intro-cabeza1 { animation-delay: .2s; }
+.intro-cabeza2 { animation-delay: .3s; }
+@keyframes intro-pop { 0% { transform: scale(0); } 100% { transform: scale(1); } }
+@keyframes intro-cae { 0% { transform: translateY(-14px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(0); opacity: 1; } }
+@keyframes intro-latidos {
+  0%, 20%, 40%, 60%, 80%, 100% { transform: scale(1); }
+  6.7%, 26.7%, 46.7%, 66.7%, 86.7% { transform: scale(.86); }
+  13.3%, 33.3%, 53.3%, 73.3%, 93.3% { transform: scale(1.08); }
+}
+@keyframes intro-colores {
+  0% { fill: var(--acento); }
+  6.7% { fill: var(--lo-basico); }
+  26.7% { fill: var(--maniobras); }
+  46.7% { fill: var(--movilidad); }
+  66.7% { fill: var(--transferencias); }
+  86.7%, 100% { fill: var(--acento); }
+}
+@keyframes intro-salida { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+.intro-carga.saltar { animation: intro-salida .25s ease-in forwards; }
