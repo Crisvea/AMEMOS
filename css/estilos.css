@@ -547,3 +547,16 @@ main { padding-top: 16px; }
 }
 @keyframes intro-salida { to { opacity: 0; visibility: hidden; pointer-events: none; } }
 .intro-carga.saltar { animation: intro-salida .25s ease-in forwards; }
+
+/* ---------- Niveles de movilidad (Conocer la AME) ---------- */
+.niveles { border: 2px solid var(--acento); border-radius: var(--radio); overflow: hidden; }
+.bloque > .niveles { margin-top: 24px; }
+.niveles ul { list-style: none; margin: 0; padding: 20px 16px; }
+.niveles-silla { background: var(--superficie); }
+.niveles-silla > .pequeno { padding: 0 16px 20px; }
+.icirc.romano { font-weight: 800; font-size: 18px; line-height: 1; color: var(--oscuro); }
+@media (min-width: 960px) {
+  .niveles ul { padding: 24px; }
+  .niveles-silla > .pequeno { padding: 0 24px 24px; }
+}
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
