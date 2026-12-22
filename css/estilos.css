@@ -205,13 +205,6 @@ body.menu-activo { overflow: hidden; }
 }
 
 /* ---------- Piezas básicas ---------- */
-.etiqueta-seccion {
-  display: flex; align-items: center; gap: 8px;
-  font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
-  margin-bottom: 8px;
-}
-.etiqueta-seccion::before { content: ""; width: 16px; height: 2px; background: var(--c); border-radius: 2px; }
-@media (min-width: 960px) { .etiqueta-seccion { font-size: 13px; line-height: 18px; } .etiqueta-seccion::before { width: 20px; } }
 
 .separador { height: 2px; border: 0; background: var(--multicolor); margin: 40px 0; border-radius: 2px; }
 @media (min-width: 960px) { .separador { margin: 56px 0; } }
@@ -432,7 +425,7 @@ main { padding-top: 16px; }
 .video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* Pasos */
-.pasos-caja { border: 1.5px solid var(--c); border-radius: var(--radio); padding: 4px 16px; list-style: none; margin: 12px 0 0; }
+.pasos-caja { border: 2px solid var(--c); border-radius: var(--radio); padding: 4px 16px; list-style: none; margin: 12px 0 0; }
 .paso { display: grid; grid-template-columns: 32px 1fr auto; gap: 12px; padding: 14px 0; align-items: start; }
 .paso + .paso { border-top: 1px solid var(--gris-linea); }
 .paso .tiempo {
